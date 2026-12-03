@@ -26,6 +26,13 @@ flutter341.buildFlutterApplication (finalAttrs: {
     hash = "sha256-Q4ETtsARec9x3hkpTysXw7iY+C3DsgK0rxZHg2t/q5o=";
   };
 
+  postPatch = ''
+    substituteInPlace lib/app_runtime/application_updates.dart \
+      --replace-fail \
+        "applicationCheckEnabled: () => true" \
+        "applicationCheckEnabled: () => false"
+  '';
+
   pubspecLock = lib.importJSON ./pubspec.lock.json;
   gitHashes = {
     flutter_inappwebview = "sha256-Vh5bZP/tkSAlstbT3souy/iLmpw3CENrA/rCUOcJb2o=";
