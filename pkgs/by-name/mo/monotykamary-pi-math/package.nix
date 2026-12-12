@@ -6,15 +6,15 @@
 
 buildNpmPackage (finalAttrs: {
   pname = "monotykamary-pi-math";
-  version = "0.5.15";
+  version = "0.5.16";
 
   __structuredAttrs = true;
 
   src = fetchFromGitHub {
     owner = "monotykamary";
     repo = "pi-math";
-    rev = "7c351be1854b46383761b8427bba4f02bfdfe824";
-    hash = "sha256-/i3+eSRxtLewdPDlIOyYcCclaz+KTr2s6VokrPnmpNw=";
+    rev = "6bb8d5d4fc8398d1fb3c8bcfdb13d6cea59772aa";
+    hash = "sha256-a2yx6Syk4Hv7Pf5xz3Knv0iZgGvIcLfkZlXn9dQsHig=";
   };
 
   postPatch = ''
@@ -22,7 +22,7 @@ buildNpmPackage (finalAttrs: {
   '';
 
   npmDepsFetcherVersion = 2;
-  npmDepsHash = "sha256-wMIqg9lK0lGc8sNQbOXVnZuvk52eHYBu0lFpa7yGc+A=";
+  npmDepsHash = "sha256-FGWNY0NYSVnR+jIEuR1XqY9AjPfF4MhKM73NO3QPkYA=";
 
   npmInstallFlags = [ "--omit=dev" ];
 
