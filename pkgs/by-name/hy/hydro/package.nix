@@ -49,6 +49,7 @@ stdenvNoCC.mkDerivation (finalAttrs: {
   patches = [
     ./paths.patch
     ./log-to-stderr.patch
+    ./no-hydro-center.patch
   ];
 
   postPatch = ''
